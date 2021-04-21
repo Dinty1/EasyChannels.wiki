@@ -40,3 +40,4 @@ This option consists of a list of channel configurations. An example is pasted b
   - `%suffix%` - The player's suffix
   - Any PAPI placeholders
 
+- `discord-format` - The format given to messages coming from Discord, if DiscordSRV is installed and the channel is linked to a Discord channel
