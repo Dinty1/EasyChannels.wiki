@@ -1,3 +1,3 @@
 [Home](https://github.com/Dinty1/EasyChannels/wiki)
 
-Setting up
+Setting Up
