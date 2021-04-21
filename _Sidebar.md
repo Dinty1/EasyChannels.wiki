@@ -6,3 +6,6 @@ Setting Up
 - [Configuration](https://github.com/Dinty1/EasyChannels/wiki/Configuration)
 
 Hooked Plugins
+- [Vault](https://github.com/Dinty1/EasyChannels/wiki/Hooked-Plugins#vault)
+- [PlaceholderAPI](https://github.com/Dinty1/EasyChannels/wiki/Hooked-Plugins#placeholderapi)
+- [DiscordSRV](https://github.com/Dinty1/EasyChannels/wiki/Hooked-Plugins#discordsrv)
