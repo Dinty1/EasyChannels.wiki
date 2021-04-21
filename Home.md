@@ -1,0 +1,11 @@
+# Welcome to the EasyChannels wiki!
+
+## What is EasyChannels?
+EasyChannels is a chat plugin that focuses on creating easy-to-use, customisable chat channels without the bloat that commonly comes with other channel-supporting chat plugins. As well as this, it offers DiscordSRV integration and the option to format the global chat.
+
+## Reporting an issue/getting support
+Please report issues either by opening an issue or joining our [Discord server](https://discord.gg/BCVHCzd77R).
+If you would like to get help setting up the plugin or resolving an issue, please join the aforementioned server.
+
+## Setting up
+Please refer to the setup page for more information
