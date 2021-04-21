@@ -33,11 +33,16 @@ This option consists of a list of channel configurations. An example is pasted b
 - `permission` (Optional) - The permission required to access the channel, is prefixed with `easychannels.`.
 - `format` - The format given to messages in-game. Available placeholders are as follows:
 
-  - `%username%` - The player's username
-  - `%displayname%` - The player's displayname
-  - `%message%` - The message
-  - `%prefix%` - The player's prefix
-  - `%suffix%` - The player's suffix
-  - Any PAPI placeholders
+  - `%username%` - The player's username.
+  - `%displayname%` - The player's displayname.
+  - `%message%` - The message.
+  - `%prefix%` - The player's prefix.
+  - `%suffix%` - The player's suffix.
+  - Any PAPI placeholders.
 
-- `discord-format` - The format given to messages coming from Discord, if DiscordSRV is installed and the channel is linked to a Discord channel
+- `discord-format` (Optional) - The format given to messages coming from Discord, if DiscordSRV is installed and the channel is linked to a Discord channel. Available placeholders:
+
+  - `%name%` - The user's displayname.
+  - `%username%` - The user's Discord username.
+  - `%tag%` - The user's Discord tag.
+  - `%message%` - The message.
