@@ -8,4 +8,4 @@ Please report issues either by opening an issue or joining our [Discord server](
 If you would like to get help setting up the plugin or resolving an issue, please join the aforementioned server.
 
 ## Setting up
-Please refer to the setup page for more information
+Please refer to the [installation](https://github.com/Dinty1/EasyChannels/wiki/Installation) page for more information.
