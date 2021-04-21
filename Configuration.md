@@ -46,3 +46,4 @@ This option consists of a list of channel configurations. An example is pasted b
   - `%username%` - The user's Discord username.
   - `%tag%` - The user's Discord tag.
   - `%message%` - The message.
+  - Any non-player PAPI placeholders.
