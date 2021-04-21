@@ -1,4 +1,5 @@
 [Home](https://github.com/Dinty1/EasyChannels/wiki)
+
 [Commands](https://github.com/Dinty1/EasyChannels/wiki/commands)
 
 
