@@ -1,5 +1,6 @@
 # Configuring the plugin
 There are a number of options that can be changed with the plugin. These options are explained below.
+You **MUST** restart your server after changing any configuration options.
 
 ## `config-version`
 An internal option used to track whether the configuration needs to be updated. Please leave this alone.
@@ -16,3 +17,26 @@ The format given to global chat messages, if `modify-global-chat` is set to true
 - `%prefix%` - The player's prefix
 - `%suffix%` - The player's suffix
 - Any PAPI placeholders
+
+## `channels`
+This option consists of a list of channel configurations. An example is pasted below.
+```yaml
+  - name: staff
+    commands: [s, staffchat, sc]
+    permission: staffchannel
+    format: "&5[Staff] &7%username%: &r%message%"
+    discord-format: "&5&o[Staff] &7%name%: &r%message%"
+```
+### Options
+- `name` - The name of the channel, can be any value except "global".
+- `commands` - A list of commands that can be used to access the channel.
+- `permission` (Optional) - The permission required to access the channel, is prefixed with `easychannels.`.
+- `format` - The format given to messages in-game. Available placeholders are as follows:
+
+  - `%username%` - The player's username
+  - `%displayname%` - The player's displayname
+  - `%message%` - The message
+  - `%prefix%` - The player's prefix
+  - `%suffix%` - The player's suffix
+  - Any PAPI placeholders
+
