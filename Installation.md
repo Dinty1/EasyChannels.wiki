@@ -1,0 +1,2 @@
+# Installation instructions
+To install the plugin, simply download it and drop into your plugins folder, then restart your server. A configuration file should be automatically created for you, which will contain everything that you will need to edit.
