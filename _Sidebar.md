@@ -1,1 +1,1 @@
-[Home](home.md)
+[Home](https://github.com/Dinty1/EasyChannels/wiki)
