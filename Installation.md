@@ -3,4 +3,4 @@ To install the plugin, simply download it and drop into your plugins folder, the
 
 For the plugin to run, you will also need to have [Vault](https://www.spigotmc.org/resources/vault.34315/) installed.
 
-Once you have set up the plugin, you can move on to [configuring](https://github.com/Dinty1/EasyChannels/wiki/Configuration) it.
+Once you have installed the plugin, you can move on to [configuring](https://github.com/Dinty1/EasyChannels/wiki/Configuration) it.
