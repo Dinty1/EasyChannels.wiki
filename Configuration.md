@@ -10,3 +10,9 @@ Whether to modify the global chat format (keep this disabled if you modify chat 
 ## `global-format`
 The format given to global chat messages, if `modify-global-chat` is set to true.
 ### Available Placeholders
+- `%username%` - The player's username
+- `%displayname%` - The player's displayname
+- `%message%` - The message
+- `%prefix%` - The player's prefix
+- `%suffix%` - The player's suffix
+- Any PAPI placeholders
