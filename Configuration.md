@@ -5,6 +5,9 @@ You **MUST** restart your server after changing any configuration options.
 ## `config-version`
 An internal option used to track whether the configuration needs to be updated. Please leave this alone.
 
+## `notify-admins-of-updates` (true/false)
+Whether players with the easychannels.adminalerts permission should be notified of available updates when they log in.
+
 ## `modify-global-chat` (true/false)
 Whether to modify the global chat format (keep this disabled if you modify chat with another chat plugin).
 
