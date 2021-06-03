@@ -21,3 +21,6 @@ Aliases: `/g`
 
 ## `/<channelcommand> [message]`
 Send a quick message to a particular channel, or start automatically speaking in that channel if no message is specified.
+
+## `/easychannels reloadconfig`
+Reload the plugin's configuration (anything to do with channels cannot be reloaded and requires a restart to take effect)
