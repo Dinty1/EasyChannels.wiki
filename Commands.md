@@ -14,6 +14,13 @@ Permission: `easychannels.leavechannel` (Set to true by default)
 
 Aliases: `/leave`, `/stoplistening`, `/mutechannel`
 
+## `/listenchannel <channel>`
+Start listening to a specific channel without joining it
+
+Permission: `easychannels.listenchannel` (Set to true by default)
+
+Aliases: `listen`, `startlistening`, `unmutechannel`
+
 ## `/globalchat [message]`
 Send a quick message to the global channel, or return to automatically speaking there if a message is not specified.
 
@@ -24,3 +31,5 @@ Send a quick message to a particular channel, or start automatically speaking in
 
 ## `/easychannels reloadconfig`
 Reload the plugin's configuration (anything to do with channels cannot be reloaded and requires a restart to take effect)
+
+Permission: `easychannels.reloadconfig`
