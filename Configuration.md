@@ -50,3 +50,5 @@ This option consists of a list of channel configurations. An example is pasted b
   - `%tag%` - The user's Discord tag.
   - `%message%` - The message.
   - Any non-player PAPI placeholders.
+
+- `range` (Optional) - The distance to broadcast messages (only players within this distance will receive them). Keep in mind that if you are linking this channel to Discord, you may see some unexpected behaviour. Set to a number less than 1 or remove entirely to disable.
