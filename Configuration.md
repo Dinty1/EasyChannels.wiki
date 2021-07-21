@@ -1,6 +1,6 @@
 # Configuring the plugin
 There are a number of options that can be changed with the plugin. These options are explained below.
-You **MUST** restart your server after changing any configuration options.
+You **MUST** restart your server after changing any channel-related configuration options. For anything else, you can use /easychannels reloadconfig
 
 ## `config-version`
 An internal option used to track whether the configuration needs to be updated. Please leave this alone.
@@ -20,6 +20,12 @@ The format given to global chat messages, if `modify-global-chat` is set to true
 - `%prefix%` - The player's prefix
 - `%suffix%` - The player's suffix
 - Any PAPI placeholders
+
+## Messages
+Messages that are sent to the player when they do something. To disable a message, set the relevant config option to `""`.
+- `channel-set-message` - shown when a player has started autochatting in a channel
+- `channel-left-message` - shown when a player has stopped listening to a channel
+- `now-listening-message` - shown when a player has started listening to a channel
 
 ## `channels`
 This option consists of a list of channel configurations. An example is pasted below.
