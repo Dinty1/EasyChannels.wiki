@@ -33,7 +33,7 @@ This option consists of a list of channel configurations. An example is pasted b
 ### Options
 - `name` - The name of the channel, can be any value except "global".
 - `commands` - A list of commands that can be used to access the channel.
-- `permission` (Optional) - The permission required to access the channel, is prefixed with `easychannels.`.
+- `permission` (Optional) - The permission required to access the channel, is prefixed with `easychannels.`. For example, if you set `permission` to `staffchannel` then it will become `easychannels.staffchannel`.
 - `format` - The format given to messages in-game. Available placeholders are as follows:
 
   - `%username%` - The player's username.
